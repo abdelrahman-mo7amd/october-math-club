@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!-- ok so this is the head, boring setup stuff, dont touch it or it gets weird fr -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>STEM October Math Club</title>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- the big top part aka the main character of the whole site -->
+    <header class="hero" id="top2">
+      <div class="stage">
+        <div class="smoke">
+        </div>
+
+        <!-- nav bar, lets ppl zoom around the page no cap -->
+        <nav class="wrap">
+          <a class="brand" href="#top2"><img src="logo.png" alt="Mandelbrot set logo"><span>STEM October<br>Math Club</span></a>
+          <div class="links">
+            <a href="#about">About</a>
+            <a href="#tracks">Tracks</a>
+            <a href="#handouts">Handouts</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <a class="btn" href="#join">Join OMC</a>
+        </nav>
+        <div class="words">
+
+          <!-- first text u see when u pull up -->
+          <div class="w1">
+            <h1>Great minds.<br>Greater explorations.</h1>
+            <p>Where curious students chase ideas further than the syllabus goes.</p>
+            <div class="cta">
+              <a class="btn solid" href="#join">Start exploring</a>
+              <a class="btn" href="#about">Meet the club</a>
+            </div>
+          </div>
+
+          <!-- this one sneaks in when u scroll, lowkey fire -->
+          <div class="w2" aria-hidden="true">
+            <h2>Every problem is uncharted territory.</h2>
+            <p>Bring your curiosity. We’ll bring the map, and draw the rest together.</p>
+          </div>
+        </div>
+
+        <!-- the old math guys pic, they be locked in -->
+        <div class="cast">
+          <div class="three">
+            <img src="three.webp" alt="Engraving of three historic mathematicians at work">
+
+            <!-- invisible boxes on each guy, hover (or tap) n his tag pops up -->
+            <button type="button" class="guy left" aria-label="Archimedes, c. 287 – 212 BC, Syracuse, Sicily (Italy)"></button>
+            <span class="tag tag-left">
+              <b>Archimedes</b>
+              <small>c. 287 – 212 BC</small>
+              <small>Syracuse, Sicily (Italy)</small>
+              <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 8 Q40 2 52 32 M40 27 L52 32 L55 19"/></svg>
+            </span>
+            <button type="button" class="guy mid" aria-label="Al-Khwarizmi, c. 780 – 850, Khwarazm (Uzbekistan)"></button>
+            <span class="tag tag-mid">
+              <b>Al-Khwarizmi</b>
+              <small>c. 780 – 850</small>
+              <small>Khwarazm (Uzbekistan)</small>
+              <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M56 8 Q20 2 8 32 M5 19 L8 32 L20 27"/></svg>
+            </span>
+            <button type="button" class="guy right" aria-label="Carl F. Gauss, 1777 – 1855, Germany"></button>
+            <span class="tag tag-right">
+              <b>Carl F. Gauss</b>
+              <small>1777 – 1855</small>
+              <small>Germany</small>
+              <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M30 2 Q42 18 30 36 M22 27 L30 36 L39 28"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- lil floating math thingies just for the vibes -->
+        <span class="f" data-x="-1" style="left:6%;top:26%">∫<sub>−∞</sub><sup>∞</sup></span><span class="f" data-x="1" style="right:6%;top:22%">a² + b² = c²</span><span class="f" data-x="-1" style="left:4%;top:56%">e<sup>iπ</sup> + 1 = 0</span><span class="f" data-x="1" style="right:4%;top:52%">lim<sub>x→0</sub> sin x / x = 1</span>
+      </div>
+    </header>
+    <main>
+
+      <!-- ABOUT US - who we even are lol -->
+      <section class="paper" id="about">
+        <div class="tear">
+        </div>
+        <div class="wrap two">
+          <h2>About us</h2>
+          <div class="big">
+            <p>We are the STEM October Math Club: students who like the part of a problem where nobody knows what to do yet.</p><br><p>We meet to try ideas, argue about proofs and explain them to each other until they hold.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- our goal, the deep emotional part fr -->
+      <section class="dark goal" id="goal" >
+        <div class="wrap">
+          <h2>Our goal</h2>
+          <p data-p data-words>To turn “I was never taught this” into “let me try something,” and to build a community that keeps trying together.</p>
+          <div class="proof">
+            <div>
+              <h3>Wonder</h3>Start with a question worth staying up for.
+            </div>
+            <div>
+              <h3>Struggle</h3>Test small cases, draw, guess, fail and try again.
+            </div>
+            <div>
+              <h3>Prove</h3>Write it so a friend is convinced.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- tracks: pick ur fighter, olympiad or calculus -->
+      <section class="paper" id="tracks">
+        <div class="tear">
+        </div>
+        <div class="wrap">
+          <h2>Our tracks</h2>
+          <div class="duo" data-p>
+            <article class="track">
+              <i aria-hidden="true">∑</i><h3>Olympiad</h3>
+              <p>The competition track. Algebra, geometry, number theory and combinatorics, trained on contest problems.</p>
+            </article>
+            <article class="track">
+              <i aria-hidden="true">∫</i><h3>Calculus</h3>
+              <p>Limits, derivatives and integrals, built up from the precalculus they stand on.</p>
+            </article>
+          </div>
+        </div>
+        <div class="tear b">
+        </div>
+      </section>
+
+      <!-- handouts!! free pdfs, we so generous ong -->
+      <section class="dark" id="handouts">
+        <div class="wrap">
+          <h2>Handouts</h2>
+          <p style="margin:0 0 44px;color:var(--grey)">Hover over a cover to peek inside. Click to open it.</p>
+          <div class="files" data-p>
+            <a class="file" href="handouts/1-counting.pdf" target="_blank" rel="noopener"><img src="img/1-counting.webp" alt="" loading="lazy"><span class="cover"><span><small>Handout 1</small><h3>FCP, counting, permutations and combinations</h3></span><b>ⁿCᵣ</b><small>Prepared by INCA<br>Open the PDF</small></span></a>
+            <a class="file" href="handouts/2-matrices.pdf" target="_blank" rel="noopener"><img src="img/2-matrices.webp" alt="" loading="lazy"><span class="cover"><span><small>Handout 2</small><h3>Matrices explained</h3></span><b>[ a b ]<br>[ c d ]</b><small>Prepared by INCA<br>Open the PDF</small></span></a>
+            <a class="file" href="handouts/3-functions.pdf" target="_blank" rel="noopener"><img src="img/3-functions.webp" alt="" loading="lazy"><span class="cover"><span><small>Handout 3</small><h3>Introduction to functions</h3></span><b>f(x)</b><small>Prepared by Hymzam<br>Open the PDF</small></span></a>
+            <a class="file" href="handouts/4-polynomials.pdf" target="_blank" rel="noopener"><img src="img/4-polynomials.webp" alt="" loading="lazy"><span class="cover"><span><small>Handout 4</small><h3>Polynomial functions</h3></span><b>aₙxⁿ</b><small>Prepared by INCA, MSA<br>Open the PDF</small></span></a>
+          </div>
+          <a class="btn" href="handouts.html">See all handouts</a>
+        </div>
+      </section>
+
+      <!-- join form, slide ur info in here bestie -->
+      <section class="paper" id="join">
+        <div class="tear">
+        </div>
+        <div class="wrap two">
+          <div>
+            <h2>Interested? Leave your info</h2>
+            <p class="big">Tell us who you are and which track pulls you in.</p>
+          </div>
+          <form>
+            <label>Full name<input name="name" required autocomplete="name"></label>
+            <label>Email<input name="email" type="email" required autocomplete="email"></label>
+            <label>Grade<input name="grade" required></label>
+            <label>Track<select name="track"><option>Olympiad</option><option>Calculus</option><option>Not sure yet</option></select></label>
+            <button class="btn">Send my info</button>
+            <p role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- got a question? spill it here -->
+      <section class="paper" id="contact" style="padding-top:20px">
+        <div class="wrap">
+          <img data-p class="nine" src="nine.webp" alt="Euclid, Pythagoras, Archimedes, Thales, Plato, Aristotle, Diophantus, Fibonacci and Newton studying a problem together">
+          <div class="two">
+            <div>
+              <h2>Have a question?</h2>
+              <p class="big">Even these nine needed to ask. Send us yours, about the club or about a problem.</p>
+            </div>
+            <form>
+              <label>Name<input name="name" required></label>
+              <label>Email<input name="email" type="email" required></label>
+              <label>Your question<textarea name="question" rows="4" required></textarea></label>
+              <button class="btn">Send my question</button>
+              <p role="status"></p>
+            </form>
+          </div>
+        </div>
+        <div class="tear b">
+        </div>
+      </section>
+
+      <!-- FAQ so ppl stop asking the same stuff lmaooo -->
+      <section class="dark" id="faq">
+        <div class="wrap two">
+          <h2>FAQ</h2>
+          <div>
+            <details>
+              <summary>Do I need competition experience?</summary>
+              <p>No. Curiosity and patience are enough to start.</p>
+            </details>
+            <details>
+              <summary>Who can join?</summary>
+              <p>Students who want to think harder about math. Leave your info and we will tell you about eligibility.</p>
+            </details>
+            <details>
+              <summary>Can I join more than one track?</summary>
+              <p>Yes. You can follow both Olympiad and Calculus.</p>
+            </details>
+            <details>
+              <summary>What if I can’t solve the problems?</summary>
+              <p>That is normal. Bring your half-finished idea; it is where the discussion starts.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- the bottom bit w the trippy zoom thingy, goes crazy -->
+    <footer>
+      <div class="wrap">
+        <div class="two">
+          <div>
+            <h2>There is always more to see.</h2>
+            <p style="color:var(--grey)">Our logo is the Mandelbrot set. Tap its edge to zoom in: the closer you look, the more there is, much like a good problem.</p><br><button class="btn" id="reset">Zoom back out</button>
+          </div>
+          <canvas width="480" height="320" aria-label="Zoomable Mandelbrot set"></canvas>
+        </div>
+        <p class="word">October<br><em>Math Club</em></p>
+        <div class="foot">
+          <span>STEM October Math Club<br>OMC Season 2026</span><span class="links"><a href="#about">About</a>
+          <a href="#handouts">Handouts</a>
+          <a href="#join">Join</a>
+          <a href="#contact">Ask us</a></span><a href="#top2">Back to top</a>
+        </div>
+      </div>
+    </footer>
+    
+<script>
+  // yo put ur form link here (like the formspree one) or the forms finna do nothing fr
+  let formUrl = '';
+
+  // grab both forms n tell em what to do when someone smashes send
+  let forms = document.querySelectorAll('form');
+  forms.forEach(function (form) {
+    form.addEventListener('submit', async function (event) {
+      event.preventDefault(); // nah dont reload the page on me bruh
+
+      let message = form.querySelector('[role=status]');
+
+      // no link yet?? then we aint sendin nothin, keep it real
+      if (formUrl == '') {
+        message.textContent = 'This form isn’t connected yet, so nothing was sent.';
+        return;
+      }
+
+      try {
+        let response = await fetch(formUrl, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' }
+        });
+
+        if (response.ok) {
+          form.reset(); // wipe it clean, fresh af
+          message.textContent = 'Sent. Thank you!';
+        } else {
+          message.textContent = 'That didn’t send. Check your connection and try again.';
+        }
+      } catch (error) {
+        // wifi prolly trippin
+        message.textContent = 'That didn’t send. Check your connection and try again.';
+      }
+    });
+  });
+
+
+  // ===== the mandelbrot thingy =====
+  // ngl this math is wild, i barely get it but it SLAPS so dont mess w it
+
+  let canvas = document.querySelector('canvas');
+  let ctx = canvas.getContext('2d');
+
+  // where we lookin at rn
+  let centerX = -0.7;
+  let centerY = 0;
+  let zoom = 3.3;
+
+  function draw() {
+    let picture = ctx.createImageData(480, 320);
+
+    // go thru every single pixel one by one, grind never stops
+    for (let y = 0; y < 320; y++) {
+      for (let x = 0; x < 480; x++) {
+        let a = centerX + (x - 240) * zoom / 480;
+        let b = centerY + (y - 160) * zoom / 480;
+
+        let real = 0;
+        let imag = 0;
+        let count = 0;
+
+        // keep loopin till the number yeets off or we hit 200
+        while (count < 200 && real * real + imag * imag < 4) {
+          let newReal = real * real - imag * imag + a;
+          imag = 2 * real * imag + b;
+          real = newReal;
+          count++;
+        }
+
+        // pick the color (its all grey lol, very aesthetic)
+        let color;
+        if (count == 200) {
+          color = 239;
+        } else {
+          color = 8 + Math.min(150, count * 4);
+        }
+
+        // each pixel got 4 slots: red green blue n see-thru
+        let spot = (y * 480 + x) * 4;
+        picture.data[spot] = color;
+        picture.data[spot + 1] = color;
+        picture.data[spot + 2] = color;
+        picture.data[spot + 3] = 255;
+      }
+    }
+
+    ctx.putImageData(picture, 0, 0);
+  }
+
+  // back to the start, we got lost in the sauce
+  function resetZoom() {
+    centerX = -0.7;
+    centerY = 0;
+    zoom = 3.3;
+    draw();
+  }
+
+  resetZoom();
+  document.getElementById('reset').addEventListener('click', resetZoom);
+
+  // click = zoom in right where u tapped, sheeeesh
+  canvas.addEventListener('click', function (event) {
+    // too deep bro, stop before it turns into pixel soup
+    if (zoom < 0.0001) {
+      return;
+    }
+
+    let box = canvas.getBoundingClientRect();
+    centerX = centerX + ((event.clientX - box.left) / box.width - 0.5) * zoom;
+    centerY = centerY + ((event.clientY - box.top) / box.height - 0.5) * zoom * 2 / 3;
+    zoom = zoom / 3;
+    draw();
+  });
+
+
+  // ===== scroll animation stuff (the drip) =====
+
+  let hero = document.querySelector('.hero');
+  let stage = document.querySelector('.stage');
+  let smoke = document.querySelector('.smoke');
+  let firstWords = document.querySelector('.w1');
+  let secondWords = document.querySelector('.w2');
+  let mathGuys = document.querySelector('.three');
+  let floaties = document.querySelectorAll('.f');
+
+  // some ppl get dizzy from moving stuff, we respect that
+  let noMotion = window.matchMedia('(prefers-reduced-motion:reduce)');
+
+  // keeps a number stuck between 0 and 1, no funny business
+  function clamp(number) {
+    return Math.max(0, Math.min(1, number));
+  }
+
+  function scrollStuff() {
+    if (noMotion.matches) {
+      return;
+    }
+
+    // how far down we scrolled, 0 = top, 1 = done
+    let progress = clamp(-hero.getBoundingClientRect().top / (hero.offsetHeight - stage.offsetHeight));
+    let fadeOut = clamp(progress / 0.35);
+    let fadeIn = clamp((progress - 0.35) / 0.25);
+
+    smoke.style.transform = 'scale(' + (1 + progress * 0.35) + ')';
+
+    // first text dips out
+    firstWords.style.opacity = 1 - fadeOut;
+    firstWords.style.transform = 'translateY(' + (-60 * fadeOut) + 'px)';
+    if (fadeOut == 1) {
+      firstWords.style.visibility = 'hidden';
+    } else {
+      firstWords.style.visibility = 'visible';
+    }
+
+    // second text pulls up
+    secondWords.style.opacity = fadeIn;
+    secondWords.style.transform = 'translateY(' + (50 * (1 - fadeIn)) + 'px)';
+
+    mathGuys.style.transform = 'translateY(' + (7 * (1 - clamp(progress / 0.6))) + '%) scale(' + (0.94 + 0.12 * clamp(progress / 0.7)) + ')';
+
+    // the math symbols float away, bye besties
+    floaties.forEach(function (item) {
+      let side = item.dataset.x; // -1 is left, 1 is right
+      item.style.transform = 'translate(' + (side * progress * 90) + 'px, ' + (-progress * 120) + 'px) rotate(' + (side * progress * 14) + 'deg)';
+    });
+  }
+
+  // phones got no mouse so tapping a guy does the same thing as hovering
+  let guys = document.querySelectorAll('.guy');
+  document.addEventListener('click', function (event) {
+    guys.forEach(function (guy) {
+      if (guy == event.target) {
+        guy.classList.toggle('on'); // tap again = bye
+      } else {
+        guy.classList.remove('on'); // only one dude at a time, no crowding
+      }
+    });
+  });
+
+  window.addEventListener('scroll', scrollStuff, { passive: true });
+  window.addEventListener('resize', scrollStuff);
+  scrollStuff(); // run it once or it looks sus on load
+</script>
+<script src="site.js"></script>
+  </body>
+</html>
